@@ -26,7 +26,7 @@ Los 164 videos del [Curso _JavaScript_](https://www.youtube.com/playlist?list=PL
 
 Las imágenes, el audio, el video y los datos que usan las clases están en [`assets`](./assets), y los estilos de los ejercicios del _DOM_, en [`css`](./css).
 
-En [aprendejavascript.org](https://aprendejavascript.org/) puedes ir registrando tu avance en el curso.
+En [jonmircha.com/cursos/js](https://jonmircha.com/cursos/js) puedes ir registrando tu avance en el curso.
 
 ## Más cursos
 
